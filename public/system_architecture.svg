@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="100%" height="100%" style="background:#ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <!-- Arrowhead markers -->
+    <marker id="arrow-right" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-left" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 9 1 L 0 5 L 9 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-up" viewBox="0 0 10 10" refX="5" refY="3" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 9 L 5 0 L 9 9 z" fill="#1e293b"/>
+    </marker>
+
+    <!-- Filters for subtle clean shadows -->
+    <filter id="card-shadow" x="-3%" y="-3%" width="106%" height="108%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- LEFT BLOCK: Next.js Frontend                                            -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <g id="nextjs-frontend">
+    <!-- Outer Card -->
+    <rect x="50" y="40" width="280" height="360" rx="16" ry="16" fill="#f8fafc" stroke="#0f172a" stroke-width="2.5" filter="url(#card-shadow)"/>
+    <text x="190" y="78" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Next.js Frontend</text>
+
+    <!-- Sub-block 1: Role Selection -->
+    <rect x="70" y="100" width="240" height="52" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="190" y="132" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Role Selection</text>
+
+    <!-- Sub-block 2: Patient Form -->
+    <rect x="70" y="170" width="240" height="52" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="190" y="202" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Patient Form</text>
+
+    <!-- Sub-block 3: Doctor Form -->
+    <rect x="70" y="240" width="240" height="52" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="190" y="272" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Doctor Form</text>
+
+    <!-- Sub-block 4: Result Views -->
+    <rect x="70" y="310" width="240" height="52" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="190" y="342" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Result Views</text>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- MIDDLE: Communication Arrows                                            -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <g id="communication-arrows">
+    <!-- REST API Requests Arrow (Top, pointing Right) -->
+    <!-- Large styled box arrow -->
+    <path d="M 350 148 L 590 148 L 590 126 L 638 165 L 590 204 L 590 182 L 350 182 Z" 
+          fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+    <text x="475" y="171" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">REST API Requests</text>
+
+    <!-- JSON Responses Arrow (Bottom, pointing Left) -->
+    <path d="M 640 260 L 400 260 L 400 238 L 352 277 L 400 316 L 400 294 L 640 294 Z" 
+          fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+    <text x="515" y="283" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">JSON Responses</text>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- RIGHT BLOCK: Python ML Backend                                          -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <g id="python-backend">
+    <!-- Outer Card -->
+    <rect x="660" y="40" width="390" height="360" rx="16" ry="16" fill="#f8fafc" stroke="#0f172a" stroke-width="2.5" filter="url(#card-shadow)"/>
+    <text x="855" y="78" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Python ML Backend</text>
+
+    <!-- Sub-block 1: Validation and Scaling -->
+    <rect x="680" y="95" width="350" height="48" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="855" y="125" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Validation and Scaling</text>
+
+    <!-- Sub-block 2: Classifier -->
+    <rect x="680" y="153" width="350" height="48" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="855" y="183" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Classifier</text>
+
+    <!-- Sub-block 3: Risk Tier Engine -->
+    <rect x="680" y="211" width="350" height="48" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="855" y="241" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">Risk Tier Engine</text>
+
+    <!-- Sub-block 4: SHAP Module -->
+    <rect x="680" y="269" width="350" height="48" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="855" y="299" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">SHAP Module</text>
+
+    <!-- Sub-block 5: LIME Module -->
+    <rect x="680" y="327" width="350" height="48" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="855" y="357" text-anchor="middle" font-size="16" font-weight="600" fill="#1e293b">LIME Module</text>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- BOTTOM BLOCK: Model Training Pipelines                                  -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <g id="model-training">
+    <!-- Connecting dashed arrows pointing UP into Python ML Backend -->
+    <line x1="770" y1="440" x2="770" y2="408" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="5,4" marker-end="url(#arrow-up)"/>
+    <line x1="930" y1="440" x2="930" y2="408" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="5,4" marker-end="url(#arrow-up)"/>
+
+    <!-- Outer Training Container -->
+    <rect x="350" y="445" width="700" height="90" rx="14" ry="14" fill="#f8fafc" stroke="#0f172a" stroke-width="2.5" filter="url(#card-shadow)"/>
+
+    <!-- Title on Left side of Training Container -->
+    <text x="445" y="484" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Model Training</text>
+    <text x="445" y="508" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Pipelines</text>
+
+    <!-- Kaggle Pipeline Sub-block -->
+    <rect x="560" y="460" width="220" height="60" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="670" y="486" text-anchor="middle" font-size="15" font-weight="600" fill="#1e293b">Kaggle Pipeline</text>
+    <text x="670" y="506" text-anchor="middle" font-size="13" font-weight="500" fill="#64748b">(Doctor Workflow)</text>
+
+    <!-- BRFSS 2015 Pipeline Sub-block -->
+    <rect x="800" y="460" width="230" height="60" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="915" y="486" text-anchor="middle" font-size="15" font-weight="600" fill="#1e293b">BRFSS 2015 Pipeline</text>
+    <text x="915" y="506" text-anchor="middle" font-size="13" font-weight="500" fill="#64748b">(Patient Workflow)</text>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- CAPTION                                                                 -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <text x="550" y="595" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a" letter-spacing="0.3">
+    Fig 3.1: System Architecture Overview
+  </text>
+</svg>
